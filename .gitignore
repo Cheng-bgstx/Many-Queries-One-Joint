@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Datasets, raw images, checkpoints, and generated outputs (NOT tracked)
+data/
+raw/
+models/
+runs/
+results/
+repro/
+work/
+code/work/
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.h5
+*.parquet
+*.tar
+*.tar.gz
+*.zip
+*.json.gz
+*.csv.gz
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
